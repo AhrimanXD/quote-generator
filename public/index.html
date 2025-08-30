@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Quote Generator</h1>
+            <p>Discover inspiring quotes and save your thoughts</p>
+        </header>
+
+        <nav>
+            <button id="homeTab" class="tab-btn active">Home</button>
+            <button id="savedTab" class="tab-btn">My Saved Quotes</button>
+        </nav>
+
+        <!-- Home Tab -->
+        <div id="homeContent" class="tab-content active">
+            <div class="quote-container">
+                <div id="quoteCard" class="quote-card">
+                    <div class="quote-text" id="quoteText">
+                        Click "Get New Quote" to start!
+                    </div>
+                    <div class="quote-author" id="quoteAuthor"></div>
+                    <div class="quote-actions" id="quoteActions" style="display: none;">
+                        <div class="vote-section">
+                            <button id="upvoteBtn" class="vote-btn">
+                                <i class="fas fa-thumbs-up"></i>
+                                <span id="upvoteCount">0</span>
+                            </button>
+                            <button id="downvoteBtn" class="vote-btn">
+                                <i class="fas fa-thumbs-down"></i>
+                                <span id="downvoteCount">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="newQuoteBtn" class="primary-btn">
+                        <i class="fas fa-refresh"></i>
+                        Get New Quote
+                    </button>
+                </div>
+
+                <div id="noteSection" class="note-section" style="display: none;">
+                    <h3>Add a Personal Note</h3>
+                    <textarea id="noteInput" placeholder="What does this quote mean to you? How does it inspire you?"></textarea>
+                    <button id="saveNoteBtn" class="secondary-btn">
+                        <i class="fas fa-save"></i>
+                        Save Note
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Saved Quotes Tab -->
+        <div id="savedContent" class="tab-content">
+            <div class="saved-quotes-container">
+                <h2>Your Saved Quotes</h2>
+                <div id="savedQuotesList"></div>
+            </div>
+        </div>
+
+        <div id="notification" class="notification"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

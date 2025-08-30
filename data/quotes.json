@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "votes": {
+      "up": 0,
+      "down": 0
+    }
+  },
+  {
+    "id": 2,
+    "text": "Life is what happens to you while you're busy making other plans.",
+    "author": "John Lennon",
+    "votes": {
+      "up": 0,
+      "down": 0
+    }
+  },
+  {
+    "id": 3,
+    "text": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "votes": {
+      "up": 0,
+      "down": 0
+    }
+  },
+  {
+    "id": 4,
+    "text": "It is during our darkest moments that we must focus to see the light.",
+    "author": "Aristotle",
+    "votes": {
+      "up": 0,
+      "down": 0
+    }
+  },
+  {
+    "id": 5,
+    "text": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney",
+    "votes": {
+      "up": 4,
+      "down": 5
+    }
+  },
+  {
+    "id": 6,
+    "text": "Don't let yesterday take up too much of today.",
+    "author": "Will Rogers",
+    "votes": {
+      "up": 0,
+      "down": 0
+    }
+  },
+  {
+    "id": 7,
+    "text": "You learn more from failure than from success.",
+    "author": "Unknown",
+    "votes": {
+      "up": 0,
+      "down": 0
+    }
+  },
+  {
+    "id": 8,
+    "text": "If you are working on something exciting that you really care about, you don't have to be pushed.",
+    "author": "Steve Jobs",
+    "votes": {
+      "up": 1,
+      "down": 1
+    }
+  }
+]
